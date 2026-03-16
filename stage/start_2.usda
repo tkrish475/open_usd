@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    subLayers = [
+        @./sub_1.usda@
+    ]
+)
+
+def Xform "World"
+{
+}
+

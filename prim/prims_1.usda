@@ -1,0 +1,25 @@
+#usda 1.0
+
+def "hello"
+{
+}
+
+def Sphere "sphere_1"
+{
+}
+
+def Sphere "sphere_2"
+{
+    double radius = 2
+}
+
+def Scope "Geometry"
+{
+    def Xform "GroupTransform"
+    {
+        def Cube "Box"
+        {
+        }
+    }
+}
+
